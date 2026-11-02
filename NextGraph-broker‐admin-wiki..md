@@ -1,5 +1,3 @@
-Welcome to the nextgraph-broker-admin wiki!
-
 ## Version 1 demo
 
 ### Authentication
